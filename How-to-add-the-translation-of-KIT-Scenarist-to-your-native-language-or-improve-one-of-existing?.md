@@ -1,4 +1,4 @@
-If the KIT Scenarist does not support preferred language, you can fix it. You just need to go forward across 6 simple steps:
+If the KIT Scenarist does not support your preferred language, you can fix it. You just need to follow 6 simple steps:
 
 1. You need to write the letter with your request from [feedback form](https://kitscenarist.ru/en/contacts.html). In the message, you need to write the translation of what language you want to add or improve.
 2. I'll prepare special files for translation and when it will be ready I'll share it with you.
