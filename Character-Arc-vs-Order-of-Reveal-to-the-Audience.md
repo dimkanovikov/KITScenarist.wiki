@@ -12,3 +12,5 @@ I would love a card view that helped me with that.   Oh, and since a scene might
 
 Hope you find this an interesting idea!
 
+(oh, nevermind, added this as an issue...)
+
